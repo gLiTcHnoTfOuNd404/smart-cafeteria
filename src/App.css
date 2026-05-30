@@ -251,3 +251,9 @@ button {
 .kpi-label {
   color: #6b7280;
 }
+
+.verified-btn {
+  background: #27ae60;
+  color: white;
+  font-weight: bold;
+}
