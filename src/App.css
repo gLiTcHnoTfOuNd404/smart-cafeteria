@@ -1,0 +1,253 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* =========================
+   Header
+========================= */
+
+h1 {
+  color: #111827;
+  font-size: 2.8rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  color: #111827;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+/* =========================
+   Occupancy
+========================= */
+
+.occupancy-number {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.status-available {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.status-moderate {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.status-busy {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* =========================
+   Seat Layout
+========================= */
+
+.cafeteria-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.table-card {
+  border-radius: 12px;
+  padding: 15px;
+  background: white;
+
+  transition: 0.2s;
+}
+
+.table-card:hover {
+  transform: translateY(-2px);
+}
+
+.table-card h4 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.table-card p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.table-seats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 10px;
+}
+
+/* =========================
+   Zone Colors
+========================= */
+
+.window-zone {
+  border: 3px solid #4a90e2;
+}
+
+.wall-zone {
+  border: 3px solid #f5a623;
+}
+
+.center-zone {
+  border: 3px solid #27ae60;
+}
+
+/* =========================
+   Seats
+========================= */
+
+.seat {
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.seat:hover {
+  transform: scale(1.05);
+}
+
+.available {
+  background-color: green;
+}
+
+.occupied {
+  background-color: red;
+}
+
+/* =========================
+   Recommendations
+========================= */
+
+.recommendations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.recommendation-card {
+  padding: 12px 20px;
+
+  background: #e3f2fd;
+
+  border: 2px solid #4a90e2;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+  font-size: 18px;
+}
+
+/* =========================
+   Forecast
+========================= */
+
+.forecast-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.forecast-bar-container {
+  flex: 1;
+  height: 20px;
+
+  background: #ddd;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+}
+
+.forecast-bar {
+  height: 100%;
+  background: #4caf50;
+}
+
+/* =========================
+   Dashboard KPI
+========================= */
+
+.kpi-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 15px;
+
+  margin-top: 15px;
+}
+
+.kpi-card {
+  background: #f8fafc;
+
+  border-radius: 10px;
+
+  padding: 15px;
+
+  text-align: center;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: 800;
+
+  color: #111827;
+}
+
+.kpi-label {
+  color: #6b7280;
+}
